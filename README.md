@@ -1,21 +1,31 @@
 # Heist Protocol
 
 **Narrative Heist / Tactical RPG**  
-Payday 2 inspired • Strong focus on story & characters • iOS + Android
+Payday 2 atmosphere + deep character drama  
+Platforms: iOS + Android
 
 ---
 
 ## О проекте
 
-**Heist Protocol** — сюжетная игра об ограблениях с сильным акцентом на персонажей, отношения и моральные выборы.  
-Атмосфера Payday 2 + глубина Disco Elysium / The Wolf Among Us.
+Сюжетная игра об ограблениях с сильным акцентом на персонажей, отношения и моральные выборы.
 
-### Ключевые особенности
-- Планирование и выполнение сложных ограблений (стелс / громкий / гибрид)
-- Глубокая система отношений между членами команды
-- Живые персонажи с личными арками, секретами и возможностью потери
-- Три акта + несколько концовок
-- Оптимизировано под мобильные устройства (iOS & Android)
+Команда профессиональных грабителей оказывается втянута в войну между корпорацией и теневой организацией.  
+Каждый член команды — живой человек со своей историей, слабостями и возможностью уйти или погибнуть.
+
+---
+
+## Текущий статус
+
+### Готово:
+- Полный Game Design Document
+- Сюжет Акта 1, 2 и 3
+- Система концовок
+- 4 детальные арки персонажей + диалоги
+- 7 ограблений
+- Системы: отношения, диалоги, ограбления, инвентарь, сохранения
+- Стартовый код под Unity
+- Стартовый код под Godot
 
 ---
 
@@ -23,32 +33,33 @@ Payday 2 inspired • Strong focus on story & characters • iOS + Android
 
 ```
 docs/
-├── GDD.md                  ← Полный Game Design Document
-├── characters.md           ← Детальные биографии и арки персонажей
-├── story-act1.md           ← Сюжет первого акта
-├── systems/
-│   ├── relationships.md
-│   ├── heist-planning.md
-│   ├── progression.md
-│   └── economy.md
-└── mobile-design.md
+├── GDD.md
+├── characters.md
+├── character-arcs.md
+├── story-act1.md
+├── story-act2.md
+├── story-act2-detailed.md
+├── story-act3.md
+├── endings.md
+├── dialogues/
+│   ├── prologue-and-safehouse.md
+│   └── character-arc-dialogues.md
+└── systems/
 
 design/
-└── first-heist.md          ← Полное описание первого ограбления
+├── first-heist.md
+├── heist-01-detailed.md
+├── heist-02.md … heist-07.md
 
 project/
-└── structure.md            ← Рекомендуемая структура проекта (Unity / Godot)
+├── structure.md
+├── data-structures.md
+├── unity-starter/
+└── godot-starter/
 ```
 
 ---
 
-## Статус
+## Репозиторий
 
-Сейчас это **полный дизайн-документ и системы**.  
-Код и прототип будут добавляться поэтапно.
-
----
-
-## Ссылки
-
-- Репозиторий: https://github.com/r525277769-glitch/heist-protocol
+https://github.com/r525277769-glitch/heist-protocol
